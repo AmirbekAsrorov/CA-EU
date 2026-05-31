@@ -1409,5 +1409,3 @@ document.getElementById('successModal').addEventListener('click',function(e){
 </script>
 </body>
 </html>
-HTMLEOF
-echo "Done — $(wc -l < /home/claude/cayouthforum/index_final.html) lines"
